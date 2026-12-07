@@ -417,10 +417,10 @@ packages:
     dependency: "direct main"
     description:
       name: go_router
-      sha256: d4105f50c438c37d0d1372b1fbf1617fe9be398b559fa29d2067756ebbd42b69
+      sha256: "63582ac4bb8a81800633d3db895d1435adc3dfae5972da9830fb6cd21cd0b35a"
       url: "https://pub.dev"
     source: hosted
-    version: "18.1.4"
+    version: "18.1.5"
   gsettings:
     dependency: transitive
     description:
@@ -553,34 +553,34 @@ packages:
     dependency: "direct main"
     description:
       name: mapbox_maps_flutter
-      sha256: "7e91927f3161f74f00b2ce5692d6c72e56ec67010e7eb32ca34c90b9a77f26c6"
+      sha256: "9e14c9d923ecd1addf2cf57f1edc07d8f5c40768016000a3533c854b82a0a918"
       url: "https://pub.dev"
     source: hosted
-    version: "3.36.0"
+    version: "3.36.1"
   mapbox_maps_flutter_mobile:
     dependency: transitive
     description:
       name: mapbox_maps_flutter_mobile
-      sha256: aa78a4c2f76f8e21006159e5db210a9a31fdcd181b2bafb24ce7b522cac4600a
+      sha256: c73d421ff0afb37f0a7d5debea45e7f7b47d8bf960bd053c45532995aebb0c2f
       url: "https://pub.dev"
     source: hosted
-    version: "3.36.0"
+    version: "3.36.1"
   mapbox_maps_flutter_platform_interface:
     dependency: transitive
     description:
       name: mapbox_maps_flutter_platform_interface
-      sha256: "21fe336d1bffd572e85df59fa1f3e5aebfc160caee1d937f1e5950f5defad21a"
+      sha256: d16482b93755a675917eca6e1672dbb77c1afdea687f9d047d7c123294c3ea00
       url: "https://pub.dev"
     source: hosted
-    version: "3.36.0"
+    version: "3.36.1"
   mapbox_maps_flutter_web:
     dependency: transitive
     description:
       name: mapbox_maps_flutter_web
-      sha256: "2c2a86e3387af5b36cd092f92dcb570850ddfea0efd107f94e0e64f4d5682d03"
+      sha256: b6e3ae9b2f316e647fd3d0907526a34644aeb94f504de7550f96725ba3e664e7
       url: "https://pub.dev"
     source: hosted
-    version: "3.36.0"
+    version: "3.36.1"
   matcher:
     dependency: transitive
     description:
