@@ -34,15 +34,15 @@ dependencies:
   flutter_appauth: ^13.2.0
   flutter_secure_storage: ^11.2.0
   flutter_riverpod: ^3.5.0
-  go_router: ^18.2.0
+  go_router: ^18.2.1
   dio: ^5.11.1
-  flutter_svg: ^2.5.1
+  flutter_svg: ^2.6.0
   video_player: ^2.14.1
   flutter_dotenv: ^6.0.2
   share_plus: 13.3.1
-  file_picker: ^13.4.1
+  file_picker: ^13.6.3
   geolocator: ^14.2.0
-  mapbox_maps_flutter: ^3.37.0
+  mapbox_maps_flutter: ^3.37.1
 
 dev_dependencies:
   flutter_test:
